@@ -12,7 +12,7 @@ I build efficient workflows, simple tools, and game technology.
 
 ## Tools
 
-`neovim` `ghostty` `archlinux` `ripgrep` `git` `flecs` `raylib` `gltf` `blender` `pi`
+`neovim` `ghostty` `archlinux` `ripgrep` `git` `flecs` `raylib` `herdr` `blender` `pi`
 
 ## Taste
 
