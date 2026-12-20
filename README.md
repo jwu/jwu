@@ -32,3 +32,6 @@ The Wire · The Expanse · Dark
 ## Links
 
 - GitHub: [@jwu](https://github.com/jwu)
+- [Blog](https://jwu.github.io/wiki/) · [Atom feed in Chinese](https://jwu.github.io/atom.xml)
+- [How I run multiple Pi agents in Herdr](https://jwu.github.io/en/pi-herdr/)
+- [Narrow 20,435 matches down to two with gsearch.nvim](https://jwu.github.io/en/gsearch/)
